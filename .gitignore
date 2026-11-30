@@ -1,0 +1,5 @@
+host_test
+host_test.exe
+*.hex
+*.elf
+*.o
