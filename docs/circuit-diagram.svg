@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 650" width="1000" height="650" role="img" aria-labelledby="title desc">
+<title id="title">Arduino UNO gas leakage alert simulation - circuit connections</title>
+<desc id="desc">A virtual potentiometer connects to 5V, A0 and common ground. D7 and D8 drive green and red LEDs through separate 220 ohm resistors. D9 drives a passive piezo buzzer. All returns share ground.</desc>
+<rect width="1000" height="650" rx="14" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#172b4d">
+<text x="40" y="48" font-size="26" font-weight="bold">Gas Leakage Detector | Circuit connections</text>
+<text x="40" y="77" font-size="16" fill="#475569">Arduino UNO • Wokwi simulation • Virtual analog sensor input</text>
+<rect x="40" y="110" width="255" height="455" rx="15" fill="#087f8c" stroke="#075d68" stroke-width="2"/>
+<rect x="62" y="135" width="58" height="43" rx="5" fill="#d1d5db" stroke="#64748b"/>
+<text x="91" y="161" font-size="11" text-anchor="middle">USB</text>
+<rect x="87" y="250" width="75" height="142" rx="6" fill="#21333b"/>
+<g stroke="#cbd5e1" stroke-width="3"><path d="M77 261 H87 M162 261 H172"/><path d="M77 274 H87 M162 274 H172"/><path d="M77 287 H87 M162 287 H172"/><path d="M77 300 H87 M162 300 H172"/><path d="M77 313 H87 M162 313 H172"/><path d="M77 326 H87 M162 326 H172"/><path d="M77 339 H87 M162 339 H172"/><path d="M77 352 H87 M162 352 H172"/><path d="M77 365 H87 M162 365 H172"/><path d="M77 378 H87 M162 378 H172"/></g>
+<text x="125" y="320" fill="#fff" font-size="12" text-anchor="middle">ATmega328P</text>
+<text x="62" y="465" font-size="25" font-weight="bold" fill="#fff">Arduino</text>
+<text x="62" y="496" font-size="23" fill="#fff">UNO</text>
+<rect x="278" y="147" width="17" height="16" rx="2" fill="#172b4d"/><circle cx="286" cy="155" r="3" fill="#e2e8f0"/><text x="268" y="160" font-size="16" text-anchor="end" fill="#fff" font-weight="bold">5V</text><rect x="278" y="232" width="17" height="16" rx="2" fill="#172b4d"/><circle cx="286" cy="240" r="3" fill="#e2e8f0"/><text x="268" y="245" font-size="16" text-anchor="end" fill="#fff" font-weight="bold">A0</text><rect x="278" y="307" width="17" height="16" rx="2" fill="#172b4d"/><circle cx="286" cy="315" r="3" fill="#e2e8f0"/><text x="268" y="320" font-size="16" text-anchor="end" fill="#fff" font-weight="bold">D7</text><rect x="278" y="387" width="17" height="16" rx="2" fill="#172b4d"/><circle cx="286" cy="395" r="3" fill="#e2e8f0"/><text x="268" y="400" font-size="16" text-anchor="end" fill="#fff" font-weight="bold">D8</text><rect x="278" y="467" width="17" height="16" rx="2" fill="#172b4d"/><circle cx="286" cy="475" r="3" fill="#e2e8f0"/><text x="268" y="480" font-size="16" text-anchor="end" fill="#fff" font-weight="bold">D9</text><rect x="278" y="542" width="17" height="16" rx="2" fill="#172b4d"/><circle cx="286" cy="550" r="3" fill="#e2e8f0"/><text x="268" y="555" font-size="16" text-anchor="end" fill="#fff" font-weight="bold">GND</text>
+<text x="590" y="119" font-size="18" font-weight="bold" text-anchor="middle">10 kΩ potentiometer</text>
+<text x="590" y="137" font-size="12" fill="#475569" text-anchor="middle">Virtual gas sensor input</text>
+<g fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M295 155 H480" stroke="#dc2626"/>
+<path d="M480 155 H501 L511 145 L531 165 L551 145 L571 165 L591 145 L611 165 L631 145 L651 165 L661 155 H700" stroke="#334155"/>
+<path d="M700 155 H920" stroke="#334155"/>
+<path d="M295 240 H590 V177" stroke="#c47b13"/>
+<path d="M581 188 L590 176 L599 188" stroke="#c47b13"/>
+<path d="M295 315 H455 M535 315 H632" stroke="#15803d"/>
+<path d="M295 395 H455 M535 395 H632" stroke="#dc2626"/>
+<path d="M295 475 H624" stroke="#2563eb"/>
+<path d="M688 315 H920 M688 395 H920 M696 475 H920 M295 550 H920 V155" stroke="#334155"/>
+</g>
+<g fill="#334155"><circle cx="920" cy="155" r="5"/><circle cx="920" cy="315" r="5"/><circle cx="920" cy="395" r="5"/><circle cx="920" cy="475" r="5"/><circle cx="920" cy="550" r="5"/></g>
+<g font-size="13" font-weight="bold">
+<text x="471" y="177" fill="#dc2626">VCC</text><text x="708" y="177">GND</text><text x="604" y="235" fill="#a16207">SIG</text>
+</g>
+<rect x="455" y="305" width="80" height="20" rx="5" fill="#e8d5aa" stroke="#927345"/><path d="M467 305 v20 M480 305 v20 M493 305 v20 M523 305 v20" stroke="#79502b" stroke-width="4"/><text x="495" y="296" text-anchor="middle" font-size="13">R1 · 220 Ω</text><path d="M632 315 H643 M643 300 L643 330 L671 315 Z M671 299 V331 M671 315 H688" fill="#15803d" stroke="#15803d" stroke-width="2.5" stroke-linejoin="round"/><path d="M658 293 l13 -12 m-2 7 l2 -7 l-7 1 M673 293 l13 -12 m-2 7 l2 -7 l-7 1" fill="none" stroke="#15803d" stroke-width="1.8"/><text x="660" y="352" font-size="14" text-anchor="middle" fill="#15803d" font-weight="bold">Green LED</text><text x="627" y="333" font-size="11">A</text><text x="685" y="333" font-size="11">K</text><rect x="455" y="385" width="80" height="20" rx="5" fill="#e8d5aa" stroke="#927345"/><path d="M467 385 v20 M480 385 v20 M493 385 v20 M523 385 v20" stroke="#79502b" stroke-width="4"/><text x="495" y="376" text-anchor="middle" font-size="13">R2 · 220 Ω</text><path d="M632 395 H643 M643 380 L643 410 L671 395 Z M671 379 V411 M671 395 H688" fill="#dc2626" stroke="#dc2626" stroke-width="2.5" stroke-linejoin="round"/><path d="M658 373 l13 -12 m-2 7 l2 -7 l-7 1 M673 373 l13 -12 m-2 7 l2 -7 l-7 1" fill="none" stroke="#dc2626" stroke-width="1.8"/><text x="660" y="432" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="bold">Red LED</text><text x="627" y="413" font-size="11">A</text><text x="685" y="413" font-size="11">K</text>
+<circle cx="660" cy="475" r="36" fill="#e2e8f0" stroke="#334155" stroke-width="2.5"/>
+<circle cx="660" cy="475" r="18" fill="#64748b"/><circle cx="660" cy="475" r="7" fill="#334155"/>
+<text x="633" y="468" font-size="15" fill="#2563eb" font-weight="bold">+</text><text x="678" y="468" font-size="15" font-weight="bold">−</text>
+<text x="660" y="530" font-size="14" text-anchor="middle" font-weight="bold">Passive piezo buzzer</text>
+<text x="920" y="575" text-anchor="end" font-size="14" font-weight="bold">Common GND</text>
+<rect x="40" y="592" width="920" height="38" rx="7" fill="#e2e8f0"/>
+<text x="55" y="616" font-size="14" fill="#334155">Simulation only: potentiometer represents sensor readings. No actual gas is used or measured.</text>
+</g></svg>
