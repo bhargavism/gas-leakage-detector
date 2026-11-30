@@ -1,0 +1,9 @@
+PASS: Sensor Value: 0 | NORMAL
+PASS: Sensor Value: 200 | NORMAL
+PASS: Sensor Value: 399 | NORMAL
+PASS: Sensor Value: 400 | WARNING
+PASS: Sensor Value: 401 | WARNING
+PASS: Sensor Value: 800 | WARNING
+PASS: Sensor Value: 1023 | WARNING
+PASS: Sensor Value: 250 | NORMAL
+8/8 host tests passed.
