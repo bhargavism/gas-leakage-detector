@@ -39,6 +39,12 @@ flowchart TD
     G --> A
 ```
 
+## Circuit connection diagram
+
+![Labeled Arduino UNO wiring diagram for the simulated gas leakage detector](docs/circuit-diagram.svg)
+
+[Open full-size circuit diagram](docs/circuit-diagram.svg)
+
 ## Simulation components and connections
 
 | Component | Connection |
@@ -54,6 +60,7 @@ The potentiometer is a safe stand-in for the gas sensor signal. The threshold of
 
 - [Arduino sketch](sketch.ino)
 - [Wokwi circuit configuration](diagram.json)
+- [Circuit wiring diagram](docs/circuit-diagram.svg)
 - [Desktop C++ tests](tests/host_test.cpp)
 - [Executed test results](docs/host-test-results.txt)
 
