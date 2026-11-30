@@ -109,6 +109,4 @@ This is a learning project, not a certified gas alarm. It does not measure actua
 - [Wokwi diagram format](https://docs.wokwi.com/diagram-format)
 - [Wokwi buzzer](https://docs.wokwi.com/parts/wokwi-buzzer)
 
-## Development note
 
-The initial code and documentation were prepared with AI assistance. Review, live simulation and physical implementation are planned as further learning activities.
